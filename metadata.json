@@ -1,0 +1,6 @@
+{
+  "name": "MechSense Agent",
+  "description": "Industrial machine fault diagnostic AI for real-world mechanical equipment analysis and practical repair guidance.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
